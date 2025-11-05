@@ -1,0 +1,25 @@
+{
+    "name": "Sandra Romero",
+    "age": 89,
+    "address": {
+        "street": "Sherri Neck",
+        "city": "Carlsonton",
+        "state": "Missouri",
+        "zip": "14927"
+    },
+    "contact": {
+        "phone": "895-957-0839",
+        "servicePhone": "800122101"
+    },
+    "birthday": "1936-27-10",
+    "ip": "151.50.65.147",
+    "foo": "bar",
+    "profile": {
+        "about": "Order lead heavy news. Born series drive talk.\nNorth space wide age. Response mean service local others. Position say drive determine. Sell vote total one alone race.\nCoach down your go.",
+        "bio": "Draw arrive officer southern stop. Lay provide plan wonder. Through arrive about."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
