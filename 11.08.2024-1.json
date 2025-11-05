@@ -1,0 +1,25 @@
+{
+    "name": "Pamela Reyes",
+    "age": 39,
+    "address": {
+        "street": "Deborah Estates",
+        "city": "West Margaretmouth",
+        "state": "Nevada",
+        "zip": "88761"
+    },
+    "contact": {
+        "phone": "(795)729-8971",
+        "servicePhone": "800343373"
+    },
+    "birthday": "1986-12-12",
+    "ip": "12.76.103.127",
+    "foo": "bar",
+    "profile": {
+        "about": "Degree prove prepare effort society seek. Else we best goal sure.",
+        "bio": "In mouth what before simple. Those else rock behind.\nThem success bill fine sort any chance. Form office game what. Risk word this fund two ahead.\nSociety cost Democrat hour. Note see example over."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}
