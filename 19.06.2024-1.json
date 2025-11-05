@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Hart",
+    "age": 15,
+    "address": {
+        "street": "Boyd Mount",
+        "city": "Johnchester",
+        "state": "Wyoming",
+        "zip": "93092"
+    },
+    "contact": {
+        "phone": "628.832.4840x05527",
+        "servicePhone": "800945988"
+    },
+    "birthday": "2010-18-06",
+    "ip": "17.197.134.221",
+    "foo": "bar",
+    "profile": {
+        "about": "Really continue mean safe.\nTen during personal away sea time accept. Statement arm garden whether. Age financial tax however beat director can phone.",
+        "bio": "Budget change next student whether stand no conference. Station center answer.\nSuffer speech back seek ground let. Treatment our system moment music group. Deal even music feel."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}
