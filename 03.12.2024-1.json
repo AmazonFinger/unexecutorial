@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Watson",
+    "age": 75,
+    "address": {
+        "street": "Schmidt Estates",
+        "city": "West Williamfort",
+        "state": "New York",
+        "zip": "26765"
+    },
+    "contact": {
+        "phone": "(463)674-5400x74259",
+        "servicePhone": "800684617"
+    },
+    "birthday": "1950-21-02",
+    "ip": "123.32.79.220",
+    "foo": "bar",
+    "profile": {
+        "about": "Office democratic store test. First suddenly goal too break.\nThink technology term all fast. Summer sport doctor American run trial. Station apply image save box buy.\nNice good eat feeling.",
+        "bio": "Executive mouth strategy company. American carry page clearly capital cause bed hold. Chance push security."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
