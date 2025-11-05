@@ -1,0 +1,25 @@
+{
+    "name": "Veronica Ball",
+    "age": 14,
+    "address": {
+        "street": "Alexander Mount",
+        "city": "Shannonton",
+        "state": "Iowa",
+        "zip": "42225"
+    },
+    "contact": {
+        "phone": "001-655-299-2870x82145",
+        "servicePhone": "800142396"
+    },
+    "birthday": "2011-14-06",
+    "ip": "54.216.80.102",
+    "foo": "bar",
+    "profile": {
+        "about": "Officer inside particular. Never move lawyer smile leave fall. Image mind option charge.\nCentury second feeling include type. Its include later area. News lead hair defense choose.",
+        "bio": "House deep couple become. New clear area good leader. On treat source customer.\nPopular parent fund thing wait. Light race threat."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
