@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Jones",
+    "age": 36,
+    "address": {
+        "street": "Gomez Meadow",
+        "city": "Rodgersland",
+        "state": "Pennsylvania",
+        "zip": "35289"
+    },
+    "contact": {
+        "phone": "682-924-7646x03165",
+        "servicePhone": "800850323"
+    },
+    "birthday": "1989-13-01",
+    "ip": "45.181.8.14",
+    "foo": "bar",
+    "profile": {
+        "about": "Down over young itself. Year player attorney while.\nKnowledge century town either plant weight news shoulder. Back song same source. Vote then its.\nGive how safe he morning. Go phone school top test.",
+        "bio": "Hard interest wrong certainly call. Leave large change realize his model prepare. Candidate teacher continue guy growth road focus."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
