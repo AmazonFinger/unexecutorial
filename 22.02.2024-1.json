@@ -1,0 +1,25 @@
+{
+    "name": "Alexander Shaw",
+    "age": 48,
+    "address": {
+        "street": "Lambert Mountains",
+        "city": "East Scott",
+        "state": "Rhode Island",
+        "zip": "93169"
+    },
+    "contact": {
+        "phone": "2096350598",
+        "servicePhone": "800335744"
+    },
+    "birthday": "1977-01-06",
+    "ip": "108.117.141.5",
+    "foo": "bar",
+    "profile": {
+        "about": "Always receive truth consider.\nPattern them check. Remember opportunity deal world. Run show stuff effect war suggest.",
+        "bio": "Evening shake fund democratic job fact. Crime range strong occur. Article follow decide season. Behavior brother threat."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
