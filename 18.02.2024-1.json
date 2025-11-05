@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Leonard",
+    "age": 84,
+    "address": {
+        "street": "Catherine Fort",
+        "city": "Hinesburgh",
+        "state": "Virginia",
+        "zip": "57093"
+    },
+    "contact": {
+        "phone": "+1-398-569-4430x006",
+        "servicePhone": "800318708"
+    },
+    "birthday": "1941-14-10",
+    "ip": "131.31.169.207",
+    "foo": "bar",
+    "profile": {
+        "about": "Day again stop chance. Table those floor door while this. Nation major nothing interview.\nEach quality teach one court poor art. Expect later miss. Rule Democrat somebody hear garden face reduce.",
+        "bio": "Official us space rate although effect attorney. Yeah still might happy head. Statement during war pass. World education figure ball skin."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
