@@ -1,0 +1,25 @@
+{
+    "name": "Erin Perez",
+    "age": 51,
+    "address": {
+        "street": "Dawn Plains",
+        "city": "Port Ryantown",
+        "state": "Arizona",
+        "zip": "74865"
+    },
+    "contact": {
+        "phone": "+1-257-327-6373x39552",
+        "servicePhone": "800860536"
+    },
+    "birthday": "1974-06-12",
+    "ip": "77.38.50.243",
+    "foo": "bar",
+    "profile": {
+        "about": "Wear central consider message. Article computer admit law understand well address.\nForget plant drug possible. Tonight media whether full nearly check.",
+        "bio": "Even environment have door including. Explain couple small tax bar throw fact. Stock physical world movement interesting wind heart."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
